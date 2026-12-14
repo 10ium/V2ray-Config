@@ -133,7 +133,10 @@ Vpnss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@51.83.192.80:8388#Free%20x81%20%40Outline
 Vpnss://YWVzLTI1Ni1nY206cFgwdWhVM1pqVWNMV1lzMFZlejU1Qk8zSm9RclJsTA@206.189.52.4:17000#Free%20x502%20%40Outline_Vpn
 Vpnss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.12.127:445#Free%20x656%20%40Outline_Vpn
 anytls://0324fbc29561@5641sdds.df6h451rh.xin:443/?insecure=1&sni=images.ctfassets.net&fp=chrome#%E9%A6%99%E6%B8%AF3%7C%40ripaojiedian
+anytls://0324fbc29561@5641sdds.df6h451rh.xin:443?insecure=1&security=tls&sni=images.ctfassets.net&fp=chrome&type=tcp&headerType=none#%E9%A6%99%E6%B8%AF3%7C%40ripaojiedian
 anytls://0324fbc29561@5641sdds.df6h451rh.xin:443?insecure=1&sni=images.ctfassets.net&fp=chrome&security=tls#%F0%9F%87%AD%F0%9F%87%B0_HK_%E9%A6%99%E6%B8%AF_IPV4
+anytls://0324fbc29561@sdf65h46wr.df6h451rh.xin:443?insecure=1&security=tls&sni=images.ctfassets.net&type=tcp&headerType=none#%E5%8F%B0%E6%B9%BE%28yudou99.com%20%E7%8E%89%E8%B1%86%E5%88%86%E4%BA%AB%29
+anytls://0324fbc29561@sdf65h46wr.df6h451rh.xin:443?insecure=1&security=tls&sni=images.ctfassets.net&type=tcp&headerType=none#%F0%9F%87%B9%F0%9F%87%BCTW%E5%8F%B0%E6%B9%BE%E4%B8%A8yoyapai.com
 anytls://0324fbc29561@sdf65h46wr.df6h451rh.xin:443?security=tls&sni=images.ctfassets.net&insecure=1#%F0%9F%87%B9%F0%9F%87%BC_TW_%E5%8F%B0%E6%B9%BE-%3E%F0%9F%87%BA%F0%9F%87%B8_US_%E7%BE%8E%E5%9B%BD_IPV4
 anytls://0ea23540-790a-4aa1-89fe-a3829505c591@192.210.226.182:44443?sni=baidu.com&insecure=1#%5B%E7%9B%B4%E8%BF%9E%5D%E7%BE%8E%E5%9B%BD2ss://YWVzLTEyOC1nY206Y2M4YjNiODgtNGNlNy00NDIwLTk3OTMtYzIzMGYxMTkxMjQ2@127.0.0.1:80#%E5%89%A9%E4%BD%99%E6%B5%81%E9%87%8F%EF%BC%9A0
 anytls://b9edc699-275e-4017-810e-42186abbdbc6@[2a14:4900:2207:3b::67a]:10444?sni=2a14-4900-2207-3b--67a.sslip.io&insecure=0#%E9%A6%99%E6%B8%AF-02%20IPv6
@@ -161,7 +164,7 @@ hy2://8864aa9f-7517-4fd5-aef1-32050eb3095d@185.92.220.240:30205?obfs=salamander&
 hy2://95317ccf-0184-0001-a6c9-2157338f3f94@81.177.219.9:443/#🇷🇺12@exclavevpn
 hy2://95d2db5c-e604-4afe-9869-e8c50dac1bfa@195.133.79.116:33659?obfs=salamander&obfs-password=ZDQxZDhjZDk4ZjAwYjIwNA%3D%3D&insecure=1&sni=hl.dport.top#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Amsterdam%20%F0%9F%8C%8D%20HY2-UDP-TLS%204%E2%83%A3
 hy2://FuxeHy2_2026Pass@38.207.136.9:443/?insecure=1&sni=jp.fuxe-source.top#🇯🇵 11@exclavevpn
-hy2://WYkP20f6ry2XbFsvQV1T4PPR@13.214.136.57:50000/?insecure=1&sni=sg-transit-2.nebulacloud.win#%E6%96%B0%E5%8A%A0%E5%9D%A12%7C%40ripaojiedian
+hy2://Qgzr9bt3Mk1I7JBPePZa1Q==@8.209.253.145:16888/?sni=8.209.253.145#🇯🇵 13@exclavevpn
 hy2://Yet-Another-Public-Config-1@206.71.158.37:35000?obfs=salamander&obfs-password=Yet-Another-Public-Config-1&insecure=1&sni=YAPC-1.afshin.ir#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Amsterdam%20%F0%9F%8C%8D%20HY2-UDP-TLS%204%E2%83%A3
 hy2://Yet-Another-Public-Config-1@206.71.158.37:35000?obfs=salamander&obfs-password=Yet-Another-Public-Config-1&sni=YAPC-1.afshin.ir#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Amsterdam%20%F0%9F%8C%8D%20HY2-UDP-TLS%204%E2%83%A3
 hy2://Yet-Another-Public-Config-1@206.71.158.37:35200?obfs=salamander&obfs-password=Yet-Another-Public-Config-1&insecure=1&sni=YAPC-1.afshin.ir#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Amsterdam%20%F0%9F%8C%8D%20HY2-UDP-TLS%204%E2%83%A3
@@ -188,9 +191,6 @@ hysteria2://1028c3c4285a.ba256f2ad3bf32bb@201.24.112.77:500?insecure=0&sni=hy2.m
 hysteria2://1028c3c4285a.ba256f2ad3bf32bb@201.24.112.77:500?security=tls&obfs=salamander&obfs-password=03746726cde807abcdd8a9ec7865afab&insecure=0&sni=hy2.milyvpn.com# @VConfing
 hysteria2://1028c3c4285a.ba256f2ad3bf32bb@201.24.112.77:500?security=tls&obfs=salamander&obfs-password=03746726cde807abcdd8a9ec7865afab&insecure=0&sni=hy2.milyvpn.com#Tel-@ProxyMtAlpha⚽15
 hysteria2://1028c3c4285a.ba256f2ad3bf32bb@201.24.112.77:500?spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=tls&obfs=salamander&obfs-password=03746726cde807abcdd8a9ec7865afab&insecure=0&sni=hy2.milyvpn.com#@B2Hub
-hysteria2://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:443?#%F0%9F%87%BA%F0%9F%87%B89%40exclavevpn
-hysteria2://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:443?fp=chrome&sni=img.chesslore.wiki#%40VPsave
-hysteria2://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:443?fp=chrome&sni=img.chesslore.wiki#%E7%BE%8E%E5%9B%BD_121309058
 hysteria2://10f02d23-1d74-4b6e-b830-815be053281d@5gzdx.344211.cc:30001/?insecure=1&sni=localhost#hy2%E5%8F%B0%E6%B9%BE09
 hysteria2://10f02d23-1d74-4b6e-b830-815be053281d@tw06.459292.xyz:30001/?insecure=1&sni=tw06.459292.xyz#hy2%E5%8F%B0%E6%B9%BE02
 hysteria2://10f02d23-1d74-4b6e-b830-815be053281d@tw07.344211.cc:8443/?insecure=1&sni=tw07.344211.cc#hy2%E5%8F%B0%E6%B9%BE04
@@ -256,6 +256,10 @@ hysteria2://3a2f9f47-dbd7-473d-98f9-4e918a7e1e54@tw40.459921.xyz:8080/?insecure=
 hysteria2://3a2f9f47-dbd7-473d-98f9-4e918a7e1e54@tw5.459921.xyz:30001/?insecure=1&sni=localhost#hy2%E5%8F%B0%E6%B9%BE03
 hysteria2://5d0a6445-a30d-4522-bb1f-94f1d3ad63be@msjp1.mangshe.xyz:20561?sni=msjp1.mangshe.xyz#%F0%9F%87%AF%F0%9F%87%B5+JP-Shinagawa-h-91663817-llafvless://5be7fb02-b6a5-450f-b041-3243b98e8420@lyra.yokkastars.com:40443?encryption=none&flow=xtls-rprx-vision&fp=chrome&headerType=none&pbk=Uvj5H9pDJP0HX2bN7NN7sCQwVCrC5N2NbKf-yuy1ikE&security=reality&sid=ee33&sni=deepl.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8+US-Buffalo-56409-llsd
 hysteria2://5d0a6445-a30d-4522-bb1f-94f1d3ad63be@msjp1.mangshe.xyz:20561?sni=msjp1.mangshe.xyz#%F0%9F%87%AF%F0%9F%87%B5+JP-Shinagawa-h-91663817-llafvless://81a9c236-bfdb-4446-9ce5-6abcce975053@45.59.124.123:8443?mode=multi&security=&encryption=none&type=tcp#%E5%89%A9%E4%BD%99%E6%B5%81%E9%87%8F%EF%BC%9A0
+hysteria2://604e63be-a4bc-45da-a6c0-d7910f304f2f@gcmmyo11e.hk-node.552213.xyz:30000?insecure=1&security=tls&sni=hk-ssl.552213.xyz#%E7%BE%8E%E5%9B%BD+%E6%96%B0%E6%B3%BD%E8%A5%BF%E5%B7%9E%28Merck%E5%85%AC%E5%8F%B8%29
+hysteria2://604e63be-a4bc-45da-a6c0-d7910f304f2f@gcmmyo11e.hk-node.552213.xyz:30000?insecure=1&sni=hk-ssl.552213.xyz#%F0%9F%87%AD%F0%9F%87%B0%20%E9%A6%99%E6%B8%AF%20%7C%20HKG
+hysteria2://604e63be-a4bc-45da-a6c0-d7910f304f2f@gcmmyo11e.hk-node.552213.xyz:30000?insecure=1&sni=hk-ssl.552213.xyz#%F0%9F%87%AD%F0%9F%87%B0%20%E9%A6%99%E6%B8%AF%20%7C%20HKG%20%231
+hysteria2://604e63be-a4bc-45da-a6c0-d7910f304f2f@gcmmyo11e.hk-node.552213.xyz:30000?sni=hk-ssl.552213.xyz&insecure=1#%F0%9F%87%AD%F0%9F%87%B0%20%E9%A6%99%E6%B8%AF%20%7C%20HKG%20%231
 hysteria2://6286105c-fb6d-11ef-be96-f23c93136cb3@107.167.18.123:1743?security=tls&sni=227fd503-t4ssg0-t5vo4i-4550.la.shifen.uk&allowInsecure=true#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Los%20Angeles%20%F0%9F%8C%8E%20HY2-UDP-TLS%204%E2%83%A3
 hysteria2://66fc385b-2626-49c4-8d2d-bc330f7500a8@[2a0b:4142:a86::3]:1443?sni=5df48d103c9de1v6.587458.xyz&security=tls&insecure=0#%5Bhy2%5DDE%EF%BD%9C%E5%BE%B7%E5%9B%BD-%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F%2F1%28ipv6%29
 hysteria2://66fc385b-2626-49c4-8d2d-bc330f7500a8@[2a12:bec4:1821:25::b]:8443?sni=c9a0c4942b7enl1v6.587458.xyz&security=tls&insecure=0#%5Bhy2%5DNL%EF%BD%9C%E8%8D%B7%E5%85%B0-%E9%98%BF%E5%A7%86%E6%96%AF%E7%89%B9%E4%B8%B9%2F1%28ipv6%29
@@ -278,16 +282,13 @@ hysteria2://8d9ddfb4-7583-45b3-acf1-5343db385a38@tw3.344211.cc:30001/?insecure=1
 hysteria2://8d9ddfb4-7583-45b3-acf1-5343db385a38@tw4.459921.xyz:30001/?insecure=1&sni=localhost#hy2%E5%8F%B0%E6%B9%BE05
 hysteria2://8d9ddfb4-7583-45b3-acf1-5343db385a38@tw40.459921.xyz:8080/?insecure=1&sni=localhost#hy2%E5%8F%B0%E6%B9%BE07
 hysteria2://8d9ddfb4-7583-45b3-acf1-5343db385a38@tw5.459921.xyz:30001/?insecure=1&sni=localhost#hy2%E5%8F%B0%E6%B9%BE03
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.213:13337/?sni=mother-earth.fyi#%23%EF%B8%8F%E2%83%A33@oneclickvpnkeysss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.75:19999#%F0%9F%87%A8%F0%9F%87%AD%20Zurich%2C%20ZH%2C%20Switzerland
-hysteria2://BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA@hy2.u-xo.ru:25443?sni=hy2.u-xo.ru#%F0%9F%87%B7%F0%9F%87%BA242326%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me/S...
-hysteria2://C0DD7bgChaltqnh%2FT2az6ijM@193.122.106.29:20000?obfs=salamander&obfs-password=C0DD7bgChaltqnh%2FT2az6ijM&sni=hy2-kr.whuiy.xyz#Rose%20%7C%20%F0%9F%87%B0%F0%9F%87%B7%20KR%20%7C%20HY2%20%7C%202665
-hysteria2://CyG0RFxMjzs41uQD4OLuHQ==@150.230.229.100:20000?mport=20000-30000&obfs=salamander&obfs-password=CyG0RFxMjzs41uQD4OLuHQ%3D%3D&sni=hy2-br2.whuiy.xyz#Rose%20%7C%20%F0%9F%87%A7%F0%9F%87%B7%20BR%20%7C%20HYSTERIA2%20%7C%202259
-hysteria2://CyG0RFxMjzs41uQD4OLuHQ==@150.230.229.100:20000?obfs=salamander&obfs-password=CyG0RFxMjzs41uQD4OLuHQ%3D%3D&sni=hy2-br2.whuiy.xyz#Rose%20%7C%20%F0%9F%87%A7%F0%9F%87%B7%20BR%20%7C%20HYSTERIA2%20%7C%202115
-hysteria2://FuxeHy2_2026Pass@38.207.136.9:443?insecure=1&sni=jp.fuxe-source.top#%E6%97%A5%E6%9C%AC_121309006
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.82:13337/?insecure=1&sni=127.0.0.1#%F0%9F%93%B212@oneclickvpnkeysss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.75:19999#%F0%9F%87%A8%F0%9F%87%AD%20Zurich%2C%20ZH%2C%20Switzerland
+hysteria2://C0DD7bgChaltqnh%2FT2az6ijM@193.122.106.29:20000?obfs=salamander&obfs-password=C0DD7bgChaltqnh%2FT2az6ijM&sni=hy2-kr.whuiy.xyz#Rose%20%7C%20%F0%9F%87%B0%F0%9F%87%B7%20KR%20%7C%20HYSTERIA2%20%7C%202659
+hysteria2://CyG0RFxMjzs41uQD4OLuHQ==@150.230.229.100:20000?mport=20000-30000&obfs=salamander&obfs-password=CyG0RFxMjzs41uQD4OLuHQ%3D%3D&sni=hy2-br2.whuiy.xyz#Rose%20%7C%20%F0%9F%87%A7%F0%9F%87%B7%20BR%20%7C%20HYSTERIA2%20%7C%202651
+hysteria2://CyG0RFxMjzs41uQD4OLuHQ==@150.230.229.100:20000?obfs=salamander&obfs-password=CyG0RFxMjzs41uQD4OLuHQ%3D%3D&sni=hy2-br2.whuiy.xyz#Rose%20%7C%20%F0%9F%87%A7%F0%9F%87%B7%20BR%20%7C%20HYSTERIA2%20%7C%202647
+hysteria2://FuxeHy2_2026Pass@38.207.136.9:443?insecure=1&sni=jp.fuxe-source.top#%E6%97%A5%E6%9C%AC_121403007
 hysteria2://FuxeHy2_2026Pass@38.207.136.9:443?insecure=1&sni=jp.fuxe-source.top#%F0%9F%87%AF%F0%9F%87%B5%2011%40exclavevpn
-hysteria2://FuxeHy2_2026Pass@38.207.136.9:443?sni=jp.fuxe-source.top#Rose%20%7C%20%F0%9F%87%AF%F0%9F%87%B5%20JP%20%7C%20HYSTERIA2%20%7C%202036
-hysteria2://FuxeHy2_2026Pass@oracle.fuxe-source.top:443?sni=oracle.fuxe-source.top#Rose%20%7C%20%F0%9F%87%AF%F0%9F%87%B5%20JP%20%7C%20HYSTERIA2%20%7C%202086
-hysteria2://HowdyHysteria2023w0W@hysteria.udpgw.com:8443?insecure=1&sni=sni-here.com&obfs=salamander&obfs-password=HysteriaHowdy#%F0%9F%92%A044%40oneclickvpnkeys
+hysteria2://FuxeHy2_2026Pass@oracle.fuxe-source.top:443?sni=oracle.fuxe-source.top#Rose%20%7C%20%F0%9F%87%AF%F0%9F%87%B5%20JP%20%7C%20HYSTERIA2%20%7C%202645
 hysteria2://J2N4ZMXF6d@193.233.134.127:11001?obfs=salamander&obfs-password=KevinZakarian&insecure=1#VPNy.net-DE%F0%9F%87%A9%F0%9F%87%AA
 hysteria2://KevinZakarian@179.61.132.96:8443?insecure=1&sni=179.61.132.96&obfs=salamander&obfs-password=KevinZakarian#%F0%9F%A9%B5%2B%40Azarakhsh_Proxy%2B%F0%9F%A9%B7
 hysteria2://KevinZakarian@179.61.132.96:8443?security=tls&obfs=salamander&obfs-password=KevinZakarian&insecure=1&sni=179.61.132.96#🩵+@Azarakhsh_Proxy+🩷
@@ -301,8 +302,8 @@ hysteria2://SNItest@37.18.14.169:443?security=tls&sni=megafon.ru&allowInsecure=t
 hysteria2://T15EDThTgP@185.111.188.106:11001?obfs=salamander&obfs-password=KevinZakarian&insecure=1#VPNy.net-CA%F0%9F%87%A8%F0%9F%87%A6
 hysteria2://Telegram:vpnjey@179.61.138.145:36264?security=tls&obfs=salamander&obfs-password=Telegram@vpnjey&insecure=0&sni=de2.jey.cc.cd#@prrofile_purple | ViP ⚡
 hysteria2://Telegram@179.61.138.145:443?insecure=0&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
-hysteria2://V2RayyNGvpn@45.141.148.212:24081?obfs=salamander&obfs-password=V2RayyNGvpn&pinSHA256=75ea66893ffc308e285d4ab765750a26d0cc91c8493fbf67eac1467d8f3e8717&sni=Play.google.com#Rose%20%7C%20%F0%9F%87%B9%F0%9F%87%B7%20TR%20%7C%20HYSTERIA2%20%7C%202619
-hysteria2://V2RayyNGvpn@45.141.148.212:24081?obfs=salamander&obfs-password=V2RayyNGvpn&pinSHA256=75ea66893ffc308e285d4ab765750a26d0cc91c8493fbf67eac1467d8f3e8717&sni=play.google.com#Rose%20%7C%20%F0%9F%87%B9%F0%9F%87%B7%20TR%20%7C%20HYSTERIA2%20%7C%202456
+hysteria2://V2RayyNGvpn@45.141.148.212:24081?obfs=salamander&obfs-password=V2RayyNGvpn&pinSHA256=75ea66893ffc308e285d4ab765750a26d0cc91c8493fbf67eac1467d8f3e8717&sni=Play.google.com#Rose%20%7C%20%F0%9F%87%B9%F0%9F%87%B7%20TR%20%7C%20HYSTERIA2%20%7C%202658
+hysteria2://V2RayyNGvpn@45.141.148.212:24081?obfs=salamander&obfs-password=V2RayyNGvpn&pinSHA256=75ea66893ffc308e285d4ab765750a26d0cc91c8493fbf67eac1467d8f3e8717&sni=play.google.com#Rose%20%7C%20%F0%9F%87%B9%F0%9F%87%B7%20TR%20%7C%20HYSTERIA2%20%7C%202657
 hysteria2://VPNJEY@179.61.138.145:36264?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram%40vpnjey
 hysteria2://VPNJEY@179.61.138.145:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram@vpnjey
 hysteria2://VPNJEy@179.61.138.145:36264?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram%40vpnjey%20%231
@@ -317,6 +318,7 @@ hysteria2://VpNJEy@179.61.138.145:36264?insecure=1&sni=de2.jey.cc.cd&obfs=salama
 hysteria2://VpNJEy@179.61.138.145:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram@vpnjey
 hysteria2://VpNJEy@[2a0f:5707:aaf1:11a6::1]:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram@vpnjey
 hysteria2://VpNJEy@[2a0f:5707:aaf1:11a6::1]:5707?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram%40vpnjey%20%236
+hysteria2://VwpGTdzKWXbY-JKl@84.75.64.219:25537?obfs=salamander&obfs-password=HkvxUCLfKAbawsbNWtSP&pinSHA256=9380f3150b49d19d24f120adc4fc8facb1a9b1a1763ab7b4c0b321c0769595a8#Rose%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20DE%20%7C%20HYSTERIA2%20%7C%204286
 hysteria2://Yet-Another-Public-Config-1@206.71.158.37:35000?obfs-password=Yet-Another-Public-Config-1&security=tls&sni=YAPC-1.afshin.ir&allowInsecure=true#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Amsterdam%20%F0%9F%8C%8D%20HY2-UDP-TLS%204%E2%83%A3
 hysteria2://Yet-Another-Public-Config-1@206.71.158.37:35000?sni=YAPC-1.afshin.ir&obfs=salamander&obfs-password=Yet-Another-Public-Config-1&insecure=1#%40AzarAndoozVPNbot
 hysteria2://Yet-Another-Public-Config-1@206.71.158.37:35200?obfs-password=Yet-Another-Public-Config-1&security=tls&sni=YAPC-1.afshin.ir&allowInsecure=true#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Amsterdam%20%F0%9F%8C%8D%20HY2-UDP-TLS%204%E2%83%A3
@@ -336,8 +338,10 @@ hysteria2://b172c76d-e25a-449a-88cc-e19e0549d863@tw3.344211.cc:30001/?insecure=1
 hysteria2://b172c76d-e25a-449a-88cc-e19e0549d863@tw4.459921.xyz:30001/?insecure=1&sni=localhost#hy2%E5%8F%B0%E6%B9%BE05
 hysteria2://b172c76d-e25a-449a-88cc-e19e0549d863@tw40.459921.xyz:8080/?insecure=1&sni=localhost#hy2%E5%8F%B0%E6%B9%BE07
 hysteria2://b172c76d-e25a-449a-88cc-e19e0549d863@tw5.459921.xyz:30001/?insecure=1&sni=localhost#hy2%E5%8F%B0%E6%B9%BE03
-hysteria2://b42d90fa667942aebc734d60@159.13.55.48:20000?mport=20000-30000&obfs=salamander&obfs-password=b42d90fa667942aebc734d60&sni=hy2-au2.whuiy.xyz#Rose%20%7C%20%F0%9F%87%A6%F0%9F%87%BA%20AU%20%7C%20HYSTERIA2%20%7C%202035
-hysteria2://b42d90fa667942aebc734d60@159.13.55.48:20000?obfs=salamander&obfs-password=b42d90fa667942aebc734d60&sni=hy2-au2.whuiy.xyz#Rose%20%7C%20%F0%9F%87%A6%F0%9F%87%BA%20AU%20%7C%20HYSTERIA2%20%7C%202016
+hysteria2://b42d90fa667942aebc734d60@159.13.55.48:20000/?obfs=salamander&obfs-password=b42d90fa667942aebc734d60&sni=hy2-au2.whuiy.xyz#📶75@oneclickvpnkeys
+hysteria2://b42d90fa667942aebc734d60@159.13.55.48:20000?mport=20000-30000&obfs=salamander&obfs-password=b42d90fa667942aebc734d60&sni=hy2-au2.whuiy.xyz#Rose%20%7C%20%F0%9F%87%A6%F0%9F%87%BA%20AU%20%7C%20HYSTERIA2%20%7C%202644
+hysteria2://b42d90fa667942aebc734d60@159.13.55.48:20000?obfs=salamander&obfs-password=b42d90fa667942aebc734d60&sni=hy2-au2.whuiy.xyz#Rose%20%7C%20%F0%9F%87%A6%F0%9F%87%BA%20AU%20%7C%20HYSTERIA2%20%7C%202211
+hysteria2://b42d90fa667942aebc734d60@159.13.55.48:20000?sni=hy2-au2.whuiy.xyz&obfs=salamander&obfs-password=b42d90fa667942aebc734d60#%F0%9F%93%B675%40oneclickvpnkeys
 hysteria2://b4bd0613-ff7c-4f2f-954d-185915e6ddad@181.214.99.162:35000?insecure=1&sni=api.kermanshahi.org&obfs=salamander&obfs-password=@JavidnamanIran-Javid-SHAH-KingRezaPahlavi#%40KAFING_2
 hysteria2://b4bd0613-ff7c-4f2f-954d-185915e6ddad@181.214.99.162:35000?security=tls&obfs=salamander&obfs-password=@JavidnamanIran-Javid-SHAH-KingRezaPahlavi&insecure=1&sni=api.kermanshahi.org#@KAFING_2
 hysteria2://b4bd0613-ff7c-4f2f-954d-185915e6ddad@206.71.158.40:35000?sni=api.kermanshahi.org&obfs=salamander&obfs-password=%40JavidnamanIran-Javid-SHAH-KingRezaPahlavi&insecure=0#%40AzarAndoozVPNbot
@@ -425,6 +429,7 @@ hysteria2://vPNJey@[2a0f:5707:aaf1:11a6::1]:36264?sni=de2.jey.cc.cd&insecure=1&o
 hysteria2://vPNJey@[2a0f:5707:aaf1:11a6::1]:5707?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram%40vpnjey%20%2310
 hysteria2://vPNjEy@179.61.138.145:36264?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram%40vpnjey%20%2311
 hysteria2://vPNjEy@179.61.138.145:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram@vpnjey
+hysteria2://vPNjEy@[2a0f:5707:aaf1:11a6::1]:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram%40vpnjey#Telegram%40vpnjey
 hysteria2://vPNjEy@[2a0f:5707:aaf1:11a6::1]:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram@vpnjey
 hysteria2://vPNjEy@[2a0f:5707:aaf1:11a6::1]:5707?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram%40vpnjey%20%2312
 hysteria2://vpNJEy@179.61.138.145:36264?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram%40vpnjey%20%2313
@@ -437,9 +442,8 @@ hysteria2://vpNJey@[2a0f:5707:aaf1:11a6::1]:36264?sni=de2.jey.cc.cd&insecure=1&o
 hysteria2://vpNJey@[2a0f:5707:aaf1:11a6::1]:5707?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram%40vpnjey%20%2316
 hysteria2://vpnJey@179.61.138.145:36264?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram%40vpnjey%20%2317
 hysteria2://vpnJey@179.61.138.145:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram@vpnjey
-hysteria2://vpnjey@179.61.138.145:36264?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram%40vpnjey%20%2318
 hysteria2://xtGIM7iEx9@91.107.190.166:8443?obfs-password=KLSADFIU43%23%24&security=tls&sni=dash.cloudflare.com&allowInsecure=true#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Falkenstein%20%F0%9F%8C%8D%20HY2-UDP-TLS%204%E2%83%A3
-hysteria2://z%2FyIxn3sBV03PkAxbnX8rg==@137.131.177.121:20000?obfs=salamander&obfs-password=z%2FyIxn3sBV03PkAxbnX8rg%3D%3D&sni=hy2-br.whuiy.xyz#Rose%20%7C%20%F0%9F%87%A7%F0%9F%87%B7%20BR%20%7C%20HY2%20%7C%202666
+hysteria2://z%2FyIxn3sBV03PkAxbnX8rg==@137.131.177.121:20000?obfs=salamander&obfs-password=z%2FyIxn3sBV03PkAxbnX8rg%3D%3D&sni=hy2-br.whuiy.xyz#Rose%20%7C%20%F0%9F%87%A7%F0%9F%87%B7%20BR%20%7C%20HYSTERIA2%20%7C%202439
 iJ9ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZkxya3VBUElSalFvb2Uw@4.231.217.136:443#%40orangevpns_bot%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86
 iJ9ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpCaFlNa0JwakFqRTZpeFN3@20.164.211.25:443#%40v2raying=====================================دوستان حمایت و ری اکشن یادتون نره🤩@v2raying
 iJ9ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprYVFIM2hHZGNQODBYRURJ@admin.c2.havij.co:443#%40Golestan_VPN%20-%20%F0%9F%8D%B7
@@ -565,11 +569,10 @@ ramss://ZDllYjBkZjMtMzE5MC00NDQ3LTg2YjYtNjU2ZmU1ZmYxMTE5Og==@172.64.143.88:443#@
 redfree8 pinned Deleted message
 redfree8 pinned «😋فقط عجله کنید تا مهلتش تموم نشده  تایم استفاده از کانفیگ های پایین محدوده اگه وصل نشد بگید عوض کنم فعلا که وصله   برای وصل شدن به ایپی امریکا از این استفاده کنید  تو هیدیفای هم میتونید بزنید 👇👇  https://raw.githubusercontent.com/NiREvil/vless/refs/heads/…»
 safeNet4All pinned Deleted message
-ss://014f8bf6-9221-4f99-838f-4c16ca90334f@91.107.169.224:80?encryption=auto&host=google.whatsapp.snapp.torob.basalam.dns-look.space.&path=%2F&security=none&type=httpupgrade#@vpnclashfa - 1
-ss://014f8bf692214f99838f4c16ca90334fOg==@91.107.169.224:80#DE%F0%9F%87%A9%F0%9F%87%AA+%7C+91.107.169.224-80+%7C+92.77ms
+socks://cm91dGUxNjRKSWEyQ0JQeGZ5OlZBd3lKUVgwaUtNSml5Q3c1VVZLOXdHSA@103.14.164.30:42000#%40vmesskhodam
+ss://014f8bf692214f99838f4c16ca90334fOg==@91.107.169.224:80#DE%F0%9F%87%A9%F0%9F%87%AA+%7C+91.107.169.224-80+%7C+122.28ms
 ss://014f8bf692214f99838f4c16ca90334fOg==@91.107.169.224:80#🔒 SS-TCP-NA 🇩🇪 DE-91.107.169.224:80
-ss://069b590d-895b-4707-bf71-7c204c3f6e77@172.245.106.236:52080?encryption=auto&headerType=http&host=down-cdn.dingtalk.com&path=%2Fx&security=none&type=tcp#@vpnclashfa - 2
-ss://069b590d895b4707bf717c204c3f6e77Og==@172.245.106.236:52080#US%F0%9F%87%BA%F0%9F%87%B8+%7C+172.245.106.236-52080+%7C+24.43ms
+ss://069b590d-895b-4707-bf71-7c204c3f6e77@172.245.106.236:52080?encryption=auto&headerType=http&host=down-cdn.dingtalk.com&path=%2Fx&security=none&type=tcp#@vpnclashfa - 2711
 ss://069b590d895b4707bf717c204c3f6e77Og==@172.245.106.236:52080#🔒 SS-TCP-NA 🇺🇸 US-172.245.106.236:52080
 ss://1a25f8ad-cad2-4e93-b5bf-34e42bcac02a@25.129.199.148:2096/?type=ws&amp;encryption=none&amp;flow=&amp;host=sni.111000.v6.rocks&amp;path=%2F%3Fed%3D2560%26Telegram%F0%9F%87%A8%F0%9F%87%B3%2B%40WangCai2&amp;security=tls&amp;sni=sni.111000.v6.rocks#%E2%99%BE%EF%B8%8F51%40oneclickvpnkeys
 ss://1b07b61e-7c71-75fa-f97d-f4a82c66cfb5@167.224.64.75:47009/?type=tcp&amp;encryption=none&amp;flow=xtls-rprx-vision&amp;sni=sun6-21.userapi.com&amp;fp=chrome&amp;security=reality&amp;pbk=tr79fhd6jVvu8d-Rp9gCEO8XtMyNpusiu3rLmIiKEnU&amp;sid=e21f2248d3f24140#%E2%99%BE%EF%B8%8F83%40oneclickvpnkeys
@@ -582,24 +585,21 @@ ss://1b6c4b21-8f28-43ba-9b33-37991d9d3572@158.160.182.134:443/?type=tcp&amp;encr
 ss://1b6c4b21-8f28-43ba-9b33-37991d9d3572@158.160.198.23:443/?type=tcp&amp;encryption=none&amp;flow=xtls-rprx-vision&amp;sni=tradingview.com&amp;fp=chrome&amp;security=reality&amp;pbk=zii4nGNapnFKL6SN8GzWNqFlElBvUCUFUThEP0kFH04&amp;sid=c6ef72e4635d15a5#24%E2%99%BE%EF%B8%8F%40oneclickvpnkeys
 ss://1b6c4b21-8f28-43ba-9b33-37991d9d3572@158.160.198.23:8443/?type=tcp&amp;encryption=none&amp;flow=xtls-rprx-vision&amp;sni=tradingview.com&amp;fp=chrome&amp;security=reality&amp;pbk=zii4nGNapnFKL6SN8GzWNqFlElBvUCUFUThEP0kFH04&amp;sid=c6ef72e4635d15a5#25%E2%99%BE%EF%B8%8F%40oneclickvpnkeys
 ss://1b6c4b21-8f28-43ba-9b33-37991d9d3572@212.233.95.237:8443/?type=tcp&amp;encryption=none&amp;flow=xtls-rprx-vision&amp;sni=tradingview.com&amp;fp=chrome&amp;security=reality&amp;pbk=zii4nGNapnFKL6SN8GzWNqFlElBvUCUFUThEP0kFH04&amp;sid=c6ef72e4635d15a5#18%E2%99%BE%EF%B8%8F%40oneclickvpnkeys
-ss://2022-blake3-aes-128-gcm:qOHCLF66+6fJFVFuWPjXZA==:qZbINYVuaY5AG0iohcNViA==@167.233.90.110:8080?mux=false#@vpnclashfa - 3
-ss://2022-blake3-aes-128-gcm:qOHCLF66+6fJFVFuWPjXZA==:qZbINYVuaY5AG0iohcNViA==@do.mufvaz.ir:8080?mux=false#@vpnclashfa - 4
+ss://2022-blake3-aes-128-gcm:qOHCLF66+6fJFVFuWPjXZA==:qZbINYVuaY5AG0iohcNViA==@167.233.90.110:8080?mux=false#@vpnclashfa - 2712
+ss://2022-blake3-aes-128-gcm:qOHCLF66+6fJFVFuWPjXZA==:qZbINYVuaY5AG0iohcNViA==@do.mufvaz.ir:8080?mux=false#@vpnclashfa - 2713
 ss://2022-blake3-aes-256-gcm:7ZCzzvKaYbHEQB+N2AUL4Ogse2Jw1AcCkknl+s+wyp4=:ruBH0vA9UOUllWfxTE4+ElNwnu8qDD9YYhunbMFKR88=@87.236.166.122:47647?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&type=tcp#%5BSS%2001%5D%20%40ResistalProxy
 ss://2022-blake3-aes-256-gcm:N2VhODIyZjQ5NWY4NGM0YmJkYmU1YjllNmMzOGQwMTY=:ODQzZWJiYjc1OTk2NDkyNjlhMDkwYWQ1NTcxYjYyZjk=@109.120.176.14:58606#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Frankfurt%20am%20Main%20%F0%9F%8C%8D%20SS-TCP-NA%204%E2%83%A3
 ss://2022-blake3-aes-256-gcm:XRZdowSz4IBP6JMfbYjbJCPEI+CTeQ0SdviuW3Q19h8=:uN1OpxLO1Va6icUUgZ13UXgde0aczOdA6+UlvSDo2lM=@94.183.156.101:51694#%F0%9F%87%AE%F0%9F%87%B7%20Iran,%20Islamic%20Republic%20Of%20-%20Tehran%20%F0%9F%8C%8F%20SS-TCP-NA%204%E2%83%A3
-ss://2022-blake3-aes-256-gcm:f2Nq5YLnyclPaWR8my7%2FVdd3ZX8URncXZNly5+HcUSs=:dQ6WYcPpGX5xIxUVPAR8w1A9eY6kEVoKKW3HleJ6o8Y=@77.90.10.175:8086#@vpnclashfa - 5
-ss://2022-blake3-aes-256-gcm:sUR6Ny8Y6PSvHhl%2FDUxconwxg6VZyFdsdfaVCvEatJo%3D%3A7bTEhHgpErKiRjE1ega%2BH6pcpJsNLFB0CjQseujAHrA%3D@129.150.59.74:14384#Rose%20%7C%20%F0%9F%87%B8%F0%9F%87%AC%20SG%20%7C%20SS%20%7C%20362
-ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=@3.122.241.248:443#@vpnclashfa - 6
-ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=@8.209.106.54:443#@vpnclashfa - 7
-ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=@8.220.81.25:443#@vpnclashfa - 8
-ss://2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g%2FGk%2FAvsrYZGhAJeGnQIx4%3D@18.133.222.237:443#@vpnclashfa - 9
-ss://2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g%2FGk%2FAvsrYZGhAJeGnQIx4=@3.8.236.216:443#@vpnclashfa - 10
-ss://2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=@18.171.190.71:443#@vpnclashfa - 11
-ss://2022-blake3-chacha20-poly1305:oQirp3av7ALs6ICJj5Qf2U8wBxlAxnCk1yk6aoAAN3A%3D@92.5.21.171:59924#@vpnclashfa - 12
-ss://2022blake3aes128gck6@167.233.90.110:8080#DE%F0%9F%87%A9%F0%9F%87%AA+%7C+167.233.90.110-8080+%7C+90.57ms
+ss://2022-blake3-aes-256-gcm:f2Nq5YLnyclPaWR8my7%2FVdd3ZX8URncXZNly5+HcUSs=:dQ6WYcPpGX5xIxUVPAR8w1A9eY6kEVoKKW3HleJ6o8Y=@77.90.10.175:8086#@vpnclashfa - 2714
+ss://2022-blake3-chacha20-poly1305:%2BSwuws7mvR4pbA6jXQMD2jNPg0A9xX%2FOzu%2BaHYTMdvg%3D@13.39.242.163:443#@vpnclashfa - 2715
+ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=@3.122.241.248:443#@vpnclashfa - 2716
+ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=@8.209.106.54:443#@vpnclashfa - 2717
+ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=@8.220.81.25:443#@vpnclashfa - 2718
+ss://2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g%2FGk%2FAvsrYZGhAJeGnQIx4%3D@18.133.222.237:443#@vpnclashfa - 2719
+ss://2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g%2FGk%2FAvsrYZGhAJeGnQIx4=@3.8.236.216:443#@vpnclashfa - 2720
+ss://2022-blake3-chacha20-poly1305:oQirp3av7ALs6ICJj5Qf2U8wBxlAxnCk1yk6aoAAN3A%3D@92.5.21.171:59924#@vpnclashfa - 2721
+ss://2022blake3aes128gck6@167.233.90.110:8080#DE%F0%9F%87%A9%F0%9F%87%AA+%7C+167.233.90.110-8080+%7C+129.14ms
 ss://2022blake3aes128gck6@167.233.90.110:8080#🔒 SS-TCP-NA 🇩🇪 DE-167.233.90.110:8080
-ss://2022blake3aes128gck6@do.mufvaz.ir:8080#DE%F0%9F%87%A9%F0%9F%87%AA+%7C+do.mufvaz.ir-8080+%7C+317.21ms
-ss://2022blake3aes256gck6@77.90.10.175:8086#DE%F0%9F%87%A9%F0%9F%87%AA+%7C+77.90.10.175-8086+%7C+118.75ms
+ss://2022blake3aes128gck6@do.mufvaz.ir:8080#DE%F0%9F%87%A9%F0%9F%87%AA+%7C+do.mufvaz.ir-8080+%7C+596.68ms
 ss://2022blake3aes256gck6@77.90.10.175:8086#🔒 SS-TCP-NA 🇩🇪 DE-77.90.10.175:8086
 ss://25aa9915-8061-4a5d-8fd8-b26c222d5b4c@188.114.98.224:8443/?type=ws&amp;encryption=none&amp;flow=&amp;host=vds.rahedarro.com&amp;path=%2Fblock&amp;security=tls&amp;sni=vds.rahedarro.com#%E2%99%BE%EF%B8%8F26%40oneclickvpnkeys
-ss://272a7c44-19a0-4e8b-9353-ea81aa281f8a@38.84.201.53:52080?encryption=auto&headerType=http&path=%2FQQqun-737805443&security=none&type=tcp#@vpnclashfa - 13
